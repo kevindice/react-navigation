@@ -1,0 +1,1 @@
+{"version":3,"file":"getStateFromHref.d.ts","sourceRoot":"","sources":["../../../src/getStateFromHref.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,gBAAgB,EAAE,KAAK,aAAa,EAAE,MAAM,wBAAwB,CAAC;AAG9E,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,SAAS,CAAC;AAE9C,wBAAgB,gBAAgB,CAC9B,IAAI,EAAE,MAAM,EACZ,OAAO,EAAE,cAAc,CAAC,aAAa,CAAC,GAAG,SAAS,GACjD,UAAU,CAAC,OAAO,gBAAgB,CAAC,CAqCrC"}
